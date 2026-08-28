@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Riders Solution - Quality motorcycle spare parts and accessories in Kapsabet, Kenya.">
+
+    <title>Riders Solution | Motorcycle Spare Parts</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f6f8;
+            color: #222;
+        }
+
+        /* ================= HEADER ================= */
+
+        header {
+            background: #111;
+            color: white;
+            padding: 16px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #ff9800;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ff9800;
+        }
+
+        /* ================= HERO ================= */
+
+        .hero {
+            min-height: 75vh;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            text-align: center;
+            padding: 60px 20px;
+
+            color: white;
+
+            background:
+                linear-gradient(
+                    rgba(0,0,0,0.65),
+                    rgba(0,0,0,0.65)
+                ),
+                url("https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1600&q=80");
+
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #ff9800;
+        }
+
+        .hero p {
+            font-size: 20px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        /* ================= BUTTONS ================= */
+
+        .btn {
+            display: inline-block;
+            padding: 14px 24px;
+            margin: 5px;
+
+            border-radius: 8px;
+
+            text-decoration: none;
+            font-weight: bold;
+
+            transition: 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .whatsapp {
+            background: #25D366;
+            color: white;
+        }
+
+        .orange {
+            background: #ff9800;
+            color: white;
+        }
+
+        .dark {
+            background: #222;
+            color: white;
+        }
+
+        /* ================= SECTIONS ================= */
+
+        .section {
+            padding: 70px 6%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        .section-title p {
+            color: #666;
+        }
+
+        /* ================= CATEGORIES ================= */
+
+        .categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 18px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .category {
+            background: white;
+            padding: 25px 15px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .category:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 22px rgba(0,0,0,0.15);
+        }
+
+        .category-icon {
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        .category h3 {
+            font-size: 17px;
+        }
+
+        /* ================= SEARCH ================= */
+
+        .search-box {
+            max-width: 650px;
+            margin: 0 auto 25px;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 16px;
+
+            border: 1px solid #ddd;
+            border-radius: 10px;
+
+            font-size: 16px;
+            outline: none;
+        }
+
+        .search-box input:focus {
+            border-color: #ff9800;
+        }
+
+        .all-products-btn {
+            display: block;
+            width: fit-content;
+            margin: 0 auto 35px;
+
+            padding: 11px 20px;
+
+            background: #222;
+            color: white;
+
+            border: none;
+            border-radius: 7px;
+
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .all-products-btn:hover {
+            background: #ff9800;
+        }
+
+        /* ================= PRODUCTS ================= */
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .product {
+            background: white;
+            border-radius: 14px;
+            overflow: hidden;
+
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+
+            transition: 0.2s;
+        }
+
+        .product:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background: #eee;
+        }
+
+        .product-info {
+            padding: 18px;
+        }
+
+        .product-info h3 {
+            margin-bottom: 8px;
+        }
+
+        .category-name {
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        .price {
+            font-size: 20px;
+            font-weight: bold;
+            color: #ff9800;
+            margin-bottom: 15px;
+        }
+
+        .product-btn {
+            display: block;
+            text-align: center;
+            padding: 11px;
+
+            border-radius: 7px;
+
+            background: #25D366;
+            color: white;
+
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .product-btn:hover {
+            background: #1ebe5d;
+        }
+
+        /* ================= ABOUT ================= */
+
+        .about {
+            background: white;
+        }
+
+        .about-content {
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .about-content p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        /* ================= CONTACT ================= */
+
+        .contact {
+            background: #111;
+            color: white;
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 12px 0;
+            font-size: 18px;
+        }
+
+        .contact .section-title p {
+            color: #ccc;
+        }
+
+        /* ================= FOOTER ================= */
+
+        footer {
+            background: #050505;
+            color: #aaa;
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        /* ================= FLOATING WHATSAPP ================= */
+
+        .floating-whatsapp {
+            position: fixed;
+
+            right: 20px;
+            bottom: 20px;
+
+            width: 60px;
+            height: 60px;
+
+            border-radius: 50%;
+
+            background: #25D366;
+            color: white;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 28px;
+
+            text-decoration: none;
+
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+
+            z-index: 2000;
+        }
+
+        .floating-whatsapp:hover {
+            transform: scale(1.08);
+        }
+
+        /* ================= MOBILE ================= */
+
+        @media (max-width: 700px) {
+
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav {
+                gap: 12px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .hero p {
+                font-size: 17px;
+            }
+
+            .section {
+                padding: 50px 5%;
+            }
+
+            .products {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+            }
+
+            .product-image {
+                height: 150px;
+            }
+
+            .product-info {
+                padding: 12px;
+            }
+
+            .product-info h3 {
+                font-size: 16px;
+            }
+
+            .price {
+                font-size: 17px;
+            }
+        }
+
+        @media (max-width: 450px) {
+
+            .products {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <div class="logo">
+        Riders <span>Solution</span>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>
+            Riders <span>Solution</span>
+        </h1>
+
+        <p>
+            Quality motorcycle spare parts and accessories
+            for riders in Kapsabet and beyond.
+        </p>
+
+        <a
+            class="btn whatsapp"
+            href="https://wa.me/254724566417?text=Hello%20Riders%20Solution%2C%20I%20would%20like%20to%20ask%20about%20motorcycle%20spare%20parts."
+            target="_blank">
+
+            💬 Chat on WhatsApp
+
+        </a>
+
+        <a
+            class="btn orange"
+            href="#products">
+
+            🏍️ View Products
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CATEGORIES ================= -->
+
+<section class="section" id="categories">
+
+    <div class="section-title">
+
+        <h2>Shop by Category</h2>
+
+        <p>
+            Select a category to find the parts you need.
+        </p>
+
+    </div>
+
+
+    <div class="categories">
+
+        <div class="category" onclick="filterCategory('Engine Parts')">
+            <div class="category-icon">⚙️</div>
+            <h3>Engine Parts</h3>
+        </div>
+
+        <div class="category" onclick="filterCategory('Tyres & Tubes')">
+            <div class="category-icon">🛞</div>
+            <h3>Tyres & Tubes</h3>
+        </div>
+
+        <div class="category" onclick="filterCategory('Batteries')">
+            <div class="category-icon">🔋</div>
+            <h3>Batteries</h3>
+        </div>
+
+        <div class="category" onclick="filterCategory('Lights')">
+            <div class="category-icon">💡</div>
+            <h3>Lights</h3>
+        </div>
+
+        <div class="category" onclick="filterCategory('Brake Parts')">
+            <div class="category-icon">🛑</div>
+            <h3>Brake Parts</h3>
+        </div>
+
+        <div class="category" onclick="filterCategory('Tools')">
+            <div class="category-icon">🔧</div>
+            <h3>Tools</h3>
+        </div>
+
+        <div class="category" onclick="filterCategory('Body Parts')">
+            <div class="category-icon">🏍️</div>
+            <h3>Body Parts</h3>
+        </div>
+
+        <div class="category" onclick="filterCategory('Accessories')">
+            <div class="category-icon">🪖</div>
+            <h3>Accessories</h3>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PRODUCTS ================= -->
+
+<section class="section" id="products">
+
+    <div class="section-title">
+
+        <h2>Our Products</h2>
+
+        <p>
+            Browse our motorcycle spare parts.
+        </p>
+
+    </div>
+
+
+    <!-- SEARCH -->
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search for a spare part..."
+            onkeyup="searchProducts()">
+
+    </div>
+
+
+    <button
+        class="all-products-btn"
+        onclick="filterCategory('all')">
+
+        🔄 Show All Products
+
+    </button>
+
+
+    <!-- PRODUCT GRID -->
+
+    <div class="products" id="productList">
+
+
+        <!-- PRODUCT 1 -->
+
+        <div class="product">
+
+            <img
+                class="product-image"
+                src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=800&q=80"
+                alt="Motorcycle tyre">
+
+            <div class="product-info">
+
+                <div class="category-name">
+                    Tyres & Tubes
+                </div>
+
+                <h3>
+                    Motorcycle Tyre
+                </h3>
+
+                <div class="price">
+                    KSh 2,500
+                </div>
+
+                <a
+                    class="product-btn"
+                    href="https://wa.me/254724566417?text=Hello%20Riders%20Solution%2C%20I%20am%20interested%20in%20the%20Motorcycle%20Tyre."
+                    target="_blank">
+
+                    💬 Ask on WhatsApp
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 2 -->
+
+        <div class="product">
+
+            <img
+                class="product-image"
+                src="https://images.unsplash.com/photo-1558981359-219d6364c9c8?auto=format&fit=crop&w=800&q=80"
+                alt="Motorcycle battery">
+
+            <div class="product-info">
+
+                <div class="category-name">
+                    Batteries
+                </div>
+
+                <h3>
+                    Motorcycle Battery
+                </h3>
+
+                <div class="price">
+                    KSh 1,800
+                </div>
+
+                <a
+                    class="product-btn"
+                    href="https://wa.me/254724566417?text=Hello%20Riders%20Solution%2C%20I%20am%20interested%20in%20the%20Motorcycle%20Battery."
+                    target="_blank">
+
+                    💬 Ask on WhatsApp
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 3 -->
+
+        <div class="product">
+
+            <img
+                class="product-image"
+                src="https://images.unsplash.com/photo-1558980664-10ea4b9e1e3c?auto=format&fit=crop&w=800&q=80"
+                alt="Motorcycle brake pads">
+
+            <div class="product-info">
+
+                <div class="category-name">
+                    Brake Parts
+                </div>
+
+                <h3>
+                    Brake Pads
+                </h3>
+
+                <div class="price">
+                    KSh 700
+                </div>
+
+                <a
+                    class="product-btn"
+                    href="https://wa.me/254724566417?text=Hello%20Riders%20Solution%2C%20I%20am%20interested%20in%20the%20Brake%20Pads."
+                    target="_blank">
+
+                    💬 Ask on WhatsApp
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 4 -->
+
+        <div class="product">
+
+            <img
+                class="product-image"
+                src="https://images.unsplash.com/photo-1558980394-0c7e5b3c7b3c?auto=format&fit=crop&w=800&q=80"
+                alt="Motorcycle headlight">
+
+            <div class="product-info">
+
+                <div class="category-name">
+                    Lights
+                </div>
+
+                <h3>
+                    Motorcycle Headlight
+                </h3>
+
+                <div class="price">
+                    KSh 1,200
+                </div>
+
+                <a
+                    class="product-btn"
+                    href="https://wa.me/254724566417?text=Hello%20Riders%20Solution%2C%20I%20am%20interested%20in%20the%20Motorcycle%20Headlight."
+                    target="_blank">
+
+                    💬 Ask on WhatsApp
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 5 -->
+
+        <div class="product">
+
+            <img
+                class="product-image"
+                src="https://images.unsplash.com/photo-1558980394-4c7f4f9b3d7b?auto=format&fit=crop&w=800&q=80"
+                alt="Motorcycle engine spare parts">
+
+            <div class="product-info">
+
+                <div class="category-name">
+                    Engine Parts
+                </div>
+
+                <h3>
+                    Engine Spare Parts
+                </h3>
+
+                <div class="price">
+                    Contact for Price
+                </div>
+
+                <a
+                    class="product-btn"
+                    href="https://wa.me/254724566417?text=Hello%20Riders%20Solution%2C%20I%20am%20interested%20in%20Engine%20Spare%20Parts."
+                    target="_blank">
+
+                    💬 Ask on WhatsApp
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 6 -->
+
+        <div class="product">
+
+            <img
+                class="product-image"
+                src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=800&q=80"
+                alt="Motorcycle accessories">
+
+            <div class="product-info">
+
+                <div class="category-name">
+                    Accessories
+                </div>
+
+                <h3>
+                    Motorcycle Accessories
+                </h3>
+
+                <div class="price">
+                    Contact for Price
+                </div>
+
+                <a
+                    class="product-btn"
+                    href="https://wa.me/254724566417?text=Hello%20Riders%20Solution%2C%20I%20am%20interested%20in%20Motorcycle%20Accessories."
+                    target="_blank">
+
+                    💬 Ask on WhatsApp
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="section about" id="about">
+
+    <div class="section-title">
+
+        <h2>About Riders Solution</h2>
+
+    </div>
+
+    <div class="about-content">
+
+        <p>
+            Riders Solution is a motorcycle spare parts and
+            accessories business based in Kapsabet, Kenya.
+
+            We aim to make it easier for riders to find the
+            parts they need and contact us quickly through
+            WhatsApp.
+
+            Whether you need engine parts, tyres, batteries,
+            brake parts, lights or motorcycle accessories,
+            contact Riders Solution and we will help you find
+            what you need.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section class="section contact" id="contact">
+
+    <div class="section-title">
+
+        <h2>Contact Riders Solution</h2>
+
+        <p>
+            Need a spare part? Talk to us.
+        </p>
+
+    </div>
+
+    <p>
+        📍 Kapsabet, Kenya
+    </p>
+
+    <p>
+        📱 0724 566 417
+    </p>
+
+    <a
+        class="btn whatsapp"
+        href="https://wa.me/254724566417?text=Hello%20Riders%20Solution%2C%20I%20would%20like%20to%20make%20an%20inquiry."
+        target="_blank">
+
+        💬 WhatsApp Us
+
+    </a>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <p>
+        © 2026 Riders Solution. All Rights Reserved.
+    </p>
+
+    <p>
+        Kapsabet, Kenya
+    </p>
+
+</footer>
+
+
+<!-- ================= FLOATING WHATSAPP ================= -->
+
+<a
+    class="floating-whatsapp"
+    href="https://wa.me/254724566417?text=Hello%20Riders%20Solution"
+    target="_blank"
+    title="Chat with Riders Solution">
+
+    💬
+
+</a>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script>
+
+    /* ================= SEARCH PRODUCTS ================= */
+
+    function searchProducts() {
+
+        const search = document
+            .getElementById("searchInput")
+            .value
+            .toLowerCase();
+
+        const products =
+            document.querySelectorAll(".product");
+
+        products.forEach(function(product) {
+
+            const text =
+                product.innerText.toLowerCase();
+
+            if (text.includes(search)) {
+
+                product.style.display = "";
+
+            } else {
+
+                product.style.display = "none";
+
+            }
+
+        });
+
+    }
+
+
+    /* ================= FILTER CATEGORIES ================= */
+
+    function filterCategory(category) {
+
+        const products =
+            document.querySelectorAll(".product");
+
+        products.forEach(function(product) {
+
+            const productCategory =
+                product
+                .querySelector(".category-name")
+                .innerText
+                .toLowerCase();
+
+            if (
+                category === "all" ||
+                productCategory === category.toLowerCase()
+            ) {
+
+                product.style.display = "";
+
+            } else {
+
+                product.style.display = "none";
+
+            }
+
+        });
+
+        /* Scroll to products */
+
+        document
+            .getElementById("products")
+            .scrollIntoView({
+                behavior: "smooth"
+            });
+
+        /* Clear search */
+
+        document
+            .getElementById("searchInput")
+            .value = "";
+
+    }
+
+</script>
+
+</body>
+</html>
